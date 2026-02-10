@@ -48,6 +48,12 @@ export default function RootLayout({
                   >
                     추천 종목
                   </Link>
+                  <Link
+                    href="/portfolio"
+                    className="hover:bg-blue-700 px-3 py-2 rounded transition-colors"
+                  >
+                    포트폴리오
+                  </Link>
                 </div>
               </div>
             </div>

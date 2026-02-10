@@ -1,7 +1,7 @@
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 from app.database import engine, Base
-from app.routers import stocks, news, news_analysis, recommendations
+from app.routers import stocks, news, news_analysis, recommendations, portfolio
 
 # Create database tables
 Base.metadata.create_all(bind=engine)
@@ -48,3 +48,4 @@ app.include_router(stocks.router, prefix="/api", tags=["stocks"])
 app.include_router(news_analysis.router, prefix="/api", tags=["news-analysis"])
 app.include_router(news.router, prefix="/api", tags=["news"])
 app.include_router(recommendations.router, prefix="/api", tags=["recommendations"])
+app.include_router(portfolio.router, prefix="/api", tags=["portfolio"])
