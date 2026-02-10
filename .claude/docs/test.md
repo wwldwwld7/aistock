@@ -1,3 +1,33 @@
+# API 테스트 결과
+
+---
+
+## Feature 1: 포트폴리오 관리 (Portfolio Management) - 2026-02-10
+
+### Account API
+
+| # | 테스트 | 입력 | 결과 | 상태 |
+|---|--------|------|------|------|
+| 1 | POST /api/account | `{name, total_balance:10M, available:10M}` | id=1 생성 | PASS |
+| 2 | GET /api/account/1 | - | 계좌 정보 반환 | PASS |
+| 3 | PUT /api/account/1 | `{invested_amount:700000}` | 업데이트 성공 | PASS |
+| 4 | GET /api/account | - | 목록 반환 | PASS |
+
+### Portfolio API
+
+| # | 테스트 | 입력 | 결과 | 상태 |
+|---|--------|------|------|------|
+| 5 | POST /api/portfolio | `{005930, qty:10, avg:70000, cur:72000}` | profit_rate=2.86% | PASS |
+| 6 | POST /api/portfolio | `{000660, qty:5, avg:150000, cur:160000}` | profit_rate=6.67% | PASS |
+| 7 | GET /api/portfolio | - | 2개 종목 반환 | PASS |
+| 8 | GET /api/portfolio/summary | - | total_asset=1,520,000, rate=4.83% | PASS |
+| 9 | PUT /api/portfolio/1 | `{current_price:75000}` | profit_rate=7.14% | PASS |
+| 10 | DELETE /api/portfolio/2 | - | 삭제 성공 | PASS |
+
+**결과: 10/10 PASS**
+
+---
+
 # Feature 3: 종목 추천 시스템 테스트 결과
 
 ## 테스트 일시

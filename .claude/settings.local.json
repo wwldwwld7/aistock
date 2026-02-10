@@ -35,7 +35,9 @@
       "Bash(ls:*)",
       "Bash(netstat:*)",
       "Bash(findstr:*)",
-      "Bash(npx next lint:*)"
+      "Bash(npx next lint:*)",
+      "Bash(.venv/Scripts/activate)",
+      "Bash(source:*)"
     ]
   }
 }
