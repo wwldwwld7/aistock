@@ -1,0 +1,41 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dir:*)",
+      "WebSearch",
+      "WebFetch(domain:naver.github.io)",
+      "WebFetch(domain:financedata.github.io)",
+      "WebFetch(domain:blog.quantylab.com)",
+      "WebFetch(domain:github.com)",
+      "Bash(wc:*)",
+      "Bash(.venvScriptspython -m pip install setuptools)",
+      "Bash(.venv/Scripts/python -m pip install:*)",
+      "Bash(powershell.exe -Command \"Test-Path ''C:\\\\Users\\\\student\\\\Desktop\\\\vibecoding\\\\aistock\\\\backend''\")",
+      "Bash(powershell.exe -Command \"Get-ChildItem ''C:\\\\Users\\\\student\\\\Desktop\\\\vibecoding\\\\aistock'' | Select-Object Name\")",
+      "Bash(powershell.exe -Command \"Get-ChildItem ''C:\\\\Users\\\\student\\\\Desktop\\\\vibecoding\\\\aistock\\\\src'' | Select-Object Name\")",
+      "Bash(powershell.exe -Command \"cd ''C:\\\\Users\\\\student\\\\Desktop\\\\vibecoding\\\\aistock\\\\src\\\\backend''; .\\\\.venv\\\\Scripts\\\\python -m *\")",
+      "Bash(.venvScriptsactivate)",
+      "Bash(pip install:*)",
+      "Bash(cmd.exe /c \"cd C:\\\\Users\\\\student\\\\Desktop\\\\vibecoding\\\\aistock\\\\src\\\\backend && .venv\\\\Scripts\\\\pip.exe install setuptools\")",
+      "Bash(cmd.exe /c \"C:\\\\Users\\\\student\\\\Desktop\\\\vibecoding\\\\aistock\\\\src\\\\backend\\\\.venv\\\\Scripts\\\\pip.exe install setuptools\")",
+      "Bash(cmd.exe:*)",
+      "Bash(powershell.exe -Command \"& ''C:\\\\Users\\\\student\\\\Desktop\\\\vibecoding\\\\aistock\\\\src\\\\backend\\\\.venv\\\\Scripts\\\\python.exe'' -c ''import feedparser; print\\(feedparser.__version__\\)''\")",
+      "Bash(powershell.exe:*)",
+      "Bash(powershell -Command:*)",
+      "Bash(curl:*)",
+      "Bash(python -m json.tool:*)",
+      "Bash(.venvScriptspython.exe -c \"from app.database import SessionLocal; from app.models.news import News; db = SessionLocal\\(\\); news = db.query\\(News\\).filter\\(News.stock_symbols.isnot\\(None\\)\\).first\\(\\); print\\(f''Stock-linked news: {news.title if news else \"\"None\"\"}''\\); print\\(f''Symbols: {news.stock_symbols if news else \"\"N/A\"\"}''\\); db.close\\(\\)\")",
+      "Bash(sqlite3:*)",
+      "Bash(find:*)",
+      "Bash(.venvScriptspython.exe -m pip install anthropic==0.18.1)",
+      "Bash(.venv/Scripts/python.exe -m pip install:*)",
+      "Bash(python:*)",
+      "Bash(npm run build:*)",
+      "Bash(npx tsc:*)",
+      "Bash(ls:*)",
+      "Bash(netstat:*)",
+      "Bash(findstr:*)",
+      "Bash(npx next lint:*)"
+    ]
+  }
+}
